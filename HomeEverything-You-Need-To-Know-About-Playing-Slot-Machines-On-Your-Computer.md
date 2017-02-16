@@ -1,4 +1,4 @@
-![](https://www.pexels.com/photo/person-using-laptop-computer-during-daytime-196655/)
+![](http://navkolonas.com/wp-content/uploads/2017/01/1-163.jpg)
 
 Slot machines are undoubtedly the most accessible casino games – not only because they do not have any specific technical requirements, but also because playing on them is not expensive. The “basic principles” refer to what you would probably like to know before launching a slot game.
 First, you should start by choosing the one that suits you best. Generally, you can choose between three or five reel slot machines. Also, note the number of pay lines – soon enough you will use them to distribute your bets efficiently.
